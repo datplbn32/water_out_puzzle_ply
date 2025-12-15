@@ -7,7 +7,6 @@ using GameTool.Assistants.DesignPattern;
 using GameTool.Audio.Scripts;
 using GameToolSample.Audio;
 using GameToolSample.Scripts.Enum;
-using TMPro;
 using UnityEditor;
 using UnityEngine;
 using VInspector;
@@ -50,7 +49,6 @@ namespace _ProjectTemplate.GamePlay
 
         [SerializeField] private Transform _pivot;
         [SerializeField] private Transform _pivotRender;
-        [SerializeField] private TextMeshPro _text;
         [SerializeField] private TypeGate _typeGate = TypeGate.None;
         [SerializeField] private Rigidbody2D _rigidbody2D;
         [SerializeField] private List<MeshRenderer> _listMeshRdrOutline = new List<MeshRenderer>();
@@ -210,21 +208,6 @@ namespace _ProjectTemplate.GamePlay
                 _meshRdrGlass.gameObject.SetActive(true);
             }
 
-            if (_iceCount > 0)
-            {
-                _text.text = _iceCount.ToString();
-                _text.gameObject.SetActive(true);
-                _freezeObject.gameObject.SetActive(true);
-                EditorUtility.SetDirty(_text);
-                EditorUtility.SetDirty(_freezeObject);
-                EditorUtility.SetDirty(_text.gameObject);
-            }
-            else
-            {
-                _freezeObject.gameObject.SetActive(false);
-                EditorUtility.SetDirty(_freezeObject);
-            }
-
             if (_isLock)
             {
                 string assetPath = "";
@@ -330,16 +313,6 @@ namespace _ProjectTemplate.GamePlay
 
         private void OnCollectBlock(Component arg1, object[] arg2)
         {
-            if (_iceCount > 0)
-            {
-                _iceCount--;
-                _text.text = _iceCount.ToString();
-                if (_iceCount <= 0)
-                {
-                    _text.gameObject.SetActive(false);
-                    _freezeObject.gameObject.SetActive(false);
-                }
-            }
         }
 
         public void SetColor()
