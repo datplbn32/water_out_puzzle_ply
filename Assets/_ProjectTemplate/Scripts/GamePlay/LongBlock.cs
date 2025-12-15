@@ -12,42 +12,57 @@ namespace _ProjectTemplate.GamePlay
         [SerializeField] private Transform _prefab_1;
         [SerializeField] private bool _isRevert;
         [SerializeField] private bool _isMid;
-
+        [SerializeField] private bool _log;
 
         private void Start()
         {
-            return;
-            
-            if (_isMid)
-            {
-                transform.localScale -= new Vector3(0.25f, 0, 0);
-            }
             var gate = LevelController.Instance.ListGate
                 .FirstOrDefault(g =>
-                    Vector2.Distance(g.transform.position - transform.position, transform.right) < 0.1f);
+                    Vector2.Distance(g.transform.position - transform.position, transform.right) < 0.25f);
 
             if (gate)
             {
                 transform.position += transform.right.normalized * 0.45f;
-                transform.localScale += new Vector3(0.225f, 0, 0);
+                transform.localScale += new Vector3(0.22f, 0, 0);
+                if (_log)
+                {
+                    Debug.Log(transform.localScale.x);
+                }
             }
 
             gate = LevelController.Instance.ListGate
                 .FirstOrDefault(g =>
-                    Vector2.Distance(g.transform.position - (_pos1.position - transform.up * 0.25f), -transform.right) < 0.1f);
+                    Vector2.Distance(g.transform.position - (_pos1.position - transform.up * 0.25f), -transform.right) < 0.25f);
 
             if (gate)
             {
+                if (_log)
+                {
+                    Debug.Log("HAVE GATE LEFT");
+                }
                 //transform.position += transform.right * 0.55f;
-                transform.localScale += new Vector3(0.225f, 0, 0);
+                transform.localScale += new Vector3(0.22f, 0, 0);
+                if (_log)
+                {
+                    Debug.Log(transform.localScale.x);
+                }
             }
 
             var scale = transform.localScale;
-            if (scale.x <= 1.1f)
+            if (scale.x <= 1.9f)
             {
+                if (_isMid)
+                {
+                    transform.localScale -= new Vector3(0.5f, 0, 0);
+                    Debug.LogError(transform.localScale);
+                }
                 var ins = Instantiate(_prefab_1, _mid.position, _mid.rotation, transform.parent);
                 var vector3 = ins.transform.localScale;
                 vector3.x = scale.x;
+                if (_log)
+                {
+                    Debug.Log(scale.x);
+                }
                 ins.transform.localScale = vector3;
                 gameObject.SetActive(false);
             }
@@ -67,6 +82,11 @@ namespace _ProjectTemplate.GamePlay
 
                 Instantiate(_prefab, _pos1.position, _pos1.rotation, transform.parent);
                 Instantiate(_prefab, _pos2.position, _pos2.rotation, transform.parent);
+            }
+
+            if (_log)
+            {
+                Debug.LogError(transform.position);
             }
         }
     }

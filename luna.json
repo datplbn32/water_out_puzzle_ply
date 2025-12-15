@@ -1,7 +1,7 @@
 {
     "version": "6.2.1",
     "projectId": "9a0c37682a9f0a741af0c03869288efa",
-    "applicationID": 35370,
+    "applicationID": 0,
     "creativeName": "AND_v1",
     "pgServer": "EU",
     "window": {
@@ -1982,10 +1982,6 @@
                 "excluded": true
             },
             {
-                "name": "UnityEngine.HeaderAttribute",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.MultilineAttribute",
                 "excluded": true
             },
@@ -2023,10 +2019,6 @@
             },
             {
                 "name": "UnityEngine.Timeline.TimeFieldAttribute",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.TooltipAttribute",
                 "excluded": true
             },
             {
@@ -2375,10 +2367,6 @@
             },
             {
                 "name": "UnityEngine.Playables.PlayableDirector",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.SkinnedMeshRenderer",
                 "excluded": true
             },
             {
@@ -3995,7 +3983,7 @@
             },
             {
                 "name": "UnityEngine.PropertyAttribute",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.HideFlags",
@@ -5059,7 +5047,7 @@
             },
             {
                 "name": "UnityEngine.SerializeFieldAttribute",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ShadowmaskMode",
@@ -7562,10 +7550,6 @@
                 "excluded": true
             },
             {
-                "name": "VInspector.ButtonAttribute",
-                "excluded": true
-            },
-            {
                 "name": "VInspector.ButtonSizeAttribute",
                 "excluded": true
             },
@@ -7575,10 +7559,6 @@
             },
             {
                 "name": "VInspector.IfAttribute",
-                "excluded": true
-            },
-            {
-                "name": "VInspector.FoldoutAttribute",
                 "excluded": true
             },
             {
@@ -7623,7 +7603,7 @@
             },
             {
                 "name": "_ProjectTemplate.GamePlay.IdBlock",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "_ProjectTemplate.GamePlay.TypeGate",
@@ -7803,7 +7783,7 @@
             },
             {
                 "name": "VInspector.EndFoldoutAttribute",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "VInspector.EndIfAttribute",
@@ -8808,6 +8788,18 @@
             {
                 "name": "DG.Tweening.Plugins.Core.ITPlugin$4",
                 "excluded": false
+            },
+            {
+                "name": "LongNC.LevelBuilder.LevelObject",
+                "excluded": true
+            },
+            {
+                "name": "pc.Debugger.Components.EditorCamera",
+                "excluded": true
+            },
+            {
+                "name": "pc.Debugger.Components.EditorGUI",
+                "excluded": true
             }
         ],
         "unusedMethods": [
@@ -9467,7 +9459,7 @@
                 "instanceMethods": [
                     {
                         "name": "format",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "equals",
@@ -17809,7 +17801,7 @@
                     },
                     {
                         "name": "eulerAngles#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "eulerAngles#set",
@@ -22263,7 +22255,7 @@
                     },
                     {
                         "name": "musicSpeaker#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "soundSpeaker#get",
@@ -22287,7 +22279,7 @@
                     },
                     {
                         "name": "PlayMusic",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "IsSameMusicClip",
@@ -22307,7 +22299,7 @@
                     },
                     {
                         "name": "UpdateMusic",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ShotWithIndex",
@@ -26287,7 +26279,7 @@
                 "instanceMethods": [
                     {
                         "name": "velocity#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "velocity#set",
@@ -26295,7 +26287,7 @@
                     },
                     {
                         "name": "angularVelocity#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "angularVelocity#set",
@@ -26307,7 +26299,7 @@
                     },
                     {
                         "name": "mass#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "mass#set",
@@ -26315,7 +26307,7 @@
                     },
                     {
                         "name": "useAutoMass#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "useAutoMass#set",
@@ -26323,7 +26315,7 @@
                     },
                     {
                         "name": "inertia#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "inertia#set",
@@ -26331,7 +26323,7 @@
                     },
                     {
                         "name": "drag#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "drag#set",
@@ -26339,7 +26331,7 @@
                     },
                     {
                         "name": "angularDrag#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "angularDrag#set",
@@ -26355,7 +26347,7 @@
                     },
                     {
                         "name": "gravityScale#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "gravityScale#set",
@@ -26363,7 +26355,7 @@
                     },
                     {
                         "name": "collisionDetectionMode#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "collisionDetectionMode#set",
@@ -26371,7 +26363,7 @@
                     },
                     {
                         "name": "simulated#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "simulated#set",
@@ -26379,7 +26371,7 @@
                     },
                     {
                         "name": "bodyType#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "bodyType#set",
@@ -26411,7 +26403,7 @@
                     },
                     {
                         "name": "constraints#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "constraints#set",
@@ -26419,7 +26411,7 @@
                     },
                     {
                         "name": "centerOfMass#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "centerOfMass#set",
@@ -26427,7 +26419,7 @@
                     },
                     {
                         "name": "rotation#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "rotation#set",
@@ -38002,6 +37994,104 @@
                     {
                         "name": "GoStore",
                         "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.HeaderAttribute",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.TooltipAttribute",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "VInspector.FoldoutAttribute",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.SkinnedMeshRenderer",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "m_BlendShapeWeights#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "m_BlendShapeWeights#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "sharedMesh#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "sharedMesh#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "rootBone#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "rootBone#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "bones#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "bones#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "blendShape#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetBlendShapeWeight",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetBlendShapeWeight",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "VInspector.ButtonAttribute",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": true
                     }
                 ]
             }
