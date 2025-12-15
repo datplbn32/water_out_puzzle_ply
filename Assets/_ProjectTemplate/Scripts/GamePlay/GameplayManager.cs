@@ -132,6 +132,7 @@ namespace _ProjectTemplate.GamePlay
             });
             _canvas.worldCamera = _mainCamera;
             canReviveAds = true;
+            AudioManager.Instance.PlayMusic(eMusicName.BG_Music);
         }
 
         private void Update()
@@ -180,7 +181,7 @@ namespace _ProjectTemplate.GamePlay
 
             if (_time < 0)
             {
-                GameManager.Instance.LosePopup = eUIName.TimeLose;
+                // GameManager.Instance.LosePopup = eUIName.TimeLose;
                 GameManager.Instance.Lose();
             }
 
@@ -328,6 +329,7 @@ namespace _ProjectTemplate.GamePlay
 
         public void CancelBooster()
         {
+            return;
             if (_isHammering)
             {
                 OffHintAllBlocks();

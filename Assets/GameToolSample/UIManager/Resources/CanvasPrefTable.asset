@@ -26,3 +26,9 @@ MonoBehaviour:
       baseUI: {fileID: 8580857771569315849, guid: 5016ed6ef37e3da4aa10429de5e1ef05, type: 3}
       resourcePath: UI/LosePopup
     isDuplicatedKey: 0
+  - key: EndCard
+    settingUI:
+      UIType: 2
+      baseUI: {fileID: 7271794126816710225, guid: a3d288f99befe114ab37c45e4e03c09a, type: 3}
+      resourcePath: UI/EndCard
+    isDuplicatedKey: 0

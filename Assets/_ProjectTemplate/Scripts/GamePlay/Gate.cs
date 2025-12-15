@@ -153,6 +153,11 @@ namespace _ProjectTemplate.GamePlay
             else if (Vector3.Angle(transform.forward, Vector3.down) <= 10)
             {
             }
+
+            if (_currentWaterFall)
+            {
+                _currentWaterFall.gameObject.SetActive(true);
+            }
             
             foreach (var spawner in _listCheck)
             {
@@ -482,16 +487,20 @@ namespace _ProjectTemplate.GamePlay
 
             if (_currentWaterFall)
             {
-                _currentWaterFall.gameObject.SetActive(true);
                 _currentWaterFall.SetColor(_listLiquidData[indexLiquid].ColorId);
+                //_currentWaterFall.gameObject.SetActive(true);
                 height -= _currentWaterFall.OffsetCell;
                 var index = Mathf.RoundToInt(height);
                 var invert = _currentWaterFall.ListFallValue[index];
-                _currentWaterFall.MeshRenderer.material.SetFloat(CutAlphaShaderId, 0);
-                _currentWaterFall.MeshRenderer.material.SetFloat(CutAlphaInvertShaderId, 1);
                 var valueCut = 1 - invert;
-
-
+                
+                // this.DelayedCall(0.02f, () =>
+                // {
+                //     _currentWaterFall.MeshRenderer.material.SetFloat(CutAlphaShaderId, 0);
+                //     _currentWaterFall.MeshRenderer.material.SetFloat(CutAlphaInvertShaderId, 1);
+                // });
+                
+                
                 DOVirtual.Float(1, invert, delay,
                         value =>
                         {
@@ -509,16 +518,16 @@ namespace _ProjectTemplate.GamePlay
                             DOVirtual.Color(_meshRenderer.material.GetColor(BaseColorShaderId),
                                 materialBlock.GetColor(BaseColorShaderId), 0.3f,
                                 value => { _meshRenderer.material.SetColor(BaseColorShaderId, value); });
-
+                
                             DOVirtual.Color(_meshRenderer.material.GetColor(EmissionColorShaderId),
                                 materialBlock.GetColor(EmissionColorShaderId),
                                 0.3f,
                                 value => { _meshRenderer.material.SetColor(EmissionColorShaderId, value); });
-
+                
                             DOVirtual.Color(_meshRenderer.material.GetColor(SColor), materialBlock.GetColor(SColor),
                                 0.3f,
                                 value => { _meshRenderer.material.SetColor(SColor, value); });
-
+                
                             DOVirtual.Float(0, valueCut, delay,
                                 value =>
                                 {
@@ -527,10 +536,10 @@ namespace _ProjectTemplate.GamePlay
                                     _currentWaterFall.MeshRenderer.material.SetFloat(MaxCutNoiseShaderId, value + 0.1f);
                                 }).SetEase(Ease.Linear).OnComplete(() =>
                             {
-                                _currentWaterFall.gameObject.SetActive(false);
+                                // _currentWaterFall.gameObject.SetActive(false);
                                 blockGroup.IsProunding = false;
                             });
-
+                
                             if (_colorId == ColorId.none)
                             {
                                 EmptyPipe();
@@ -576,6 +585,13 @@ namespace _ProjectTemplate.GamePlay
             }
 
             return far;
+        }
+
+        [Button]
+        public void SetSSS()
+        {
+            _currentWaterFall.MeshRenderer.material.SetFloat(CutAlphaShaderId, 0);
+            _currentWaterFall.MeshRenderer.material.SetFloat(CutAlphaInvertShaderId, 1);
         }
     }
 

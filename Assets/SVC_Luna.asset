@@ -7535,7 +7535,7 @@ MonoBehaviour:
     - _NORMALMAP
   _includedShaderVariants: []
   _excludedShaderVariants: []
-  version: 265
+  version: 867
   _shaderParsedShaders:
   - ParsedSubShaders:
     - Index: 0
@@ -110578,13 +110578,13 @@ MonoBehaviour:
       upToDate: 0
       keywords: []
   _modifiedShaders: []
-  invalidShaders: 0
+  invalidShaders: 1
   _sceneLightData:
     PointLightCount: 0
     SpotLightCount: 0
-    DirectionalLightCount: 0
-    LightmapOn: 0
-    DirlightmapCombined: 0
+    DirectionalLightCount: 8
+    LightmapOn: 1
+    DirlightmapCombined: 1
     DirectionalCookieExists: 0
     PointCookieExists: 0
     SpotCookieExists: 0

@@ -3,6 +3,7 @@ namespace GameToolSample.Audio
     public enum eMusicName
     {
         None,
+BG_Music,
     }
     public enum eSoundName
     {
@@ -15,6 +16,12 @@ namespace GameToolSample.Audio
         CollectBlock,
         blockclick,
         block_put,
-        victory
+        victory,
+Freeze,
+hammer,
+lose,
+magnet,
+ClaimCoin,
+CoinSpawn,
     }
 }

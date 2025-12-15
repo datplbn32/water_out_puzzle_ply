@@ -42,9 +42,6 @@ Material:
     m_Ints: []
     m_Floats:
     - _BumpScale: 0.461
-    - _CutAlphaInvert: 0.42270154
-    - _MaxCutNoise: 0.57729846
-    - _MinCutNoise: 0.52729845
     - _RampThreshold: 0.716
     - _SpecularRoughness: 0.544
     m_Colors:

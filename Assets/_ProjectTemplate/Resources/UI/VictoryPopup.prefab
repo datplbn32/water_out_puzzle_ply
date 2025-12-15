@@ -323,7 +323,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.064, y: -488.7}
+  m_AnchoredPosition: {x: 0.064, y: -407}
   m_SizeDelta: {x: 331.0143, y: 172.1945}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4433363479824604320
@@ -694,7 +694,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 37.100025}
+  m_AnchoredPosition: {x: 0, y: 12.5}
   m_SizeDelta: {x: 500, y: 194}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4433363481282134963
@@ -725,7 +725,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: CLAIM
+  m_text: 'NEXT
+
+    LEVEL'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 124b008a27a7bd542863a9f58f3deb45, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: 570f5df6e1af5844f89c4e957efc819e, type: 2}
@@ -752,8 +754,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 57.3
-  m_fontSizeBase: 57.3
+  m_fontSize: 58.4
+  m_fontSizeBase: 58.4
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -764,7 +766,7 @@ MonoBehaviour:
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_wordSpacing: 0
-  m_lineSpacing: 0
+  m_lineSpacing: -67.3
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
@@ -1085,7 +1087,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &3376715350507006843
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1299,7 +1301,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &7266476751941193695
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1449,7 +1451,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &7936110838175074726
 RectTransform:
   m_ObjectHideFlags: 0
