@@ -14,8 +14,9 @@ namespace DatdevUlts.AnimationUtils
         [SerializeField] private float _defaultMixDuration = 0.25f;
         [SerializeField] private bool _enableLog;
         [AnimName] [SerializeField] private string _animName;
-        private string m_animName;
+        private string m_animName = "";
         private Animator _animator;
+        private AnimatorEvent _animatorEvent;
         private bool _pausingLoop;
         private bool _awaked;
         private bool _protectEnd;
@@ -94,10 +95,23 @@ namespace DatdevUlts.AnimationUtils
             }
         }
 
-        /// <summary>
-        /// arg1: Tên sự kiện
-        /// </summary>
-        public event Action<string> TrackEvent;
+        public AnimatorEvent AnimatorEvent
+        {
+            get
+            {
+                if (!_animatorEvent)
+                {
+                    _animatorEvent = GetComponent<AnimatorEvent>();
+                }
+
+                if (!_animatorEvent)
+                {
+                    _animatorEvent = gameObject.AddComponent<AnimatorEvent>();
+                }
+                
+                return _animatorEvent;
+            }
+        }
 
         private void Awake()
         {
@@ -166,6 +180,10 @@ namespace DatdevUlts.AnimationUtils
                 {
                     Update(deltatime * Pausing);
                 }
+                else if (PausingLoop)
+                {
+                    Update(0);
+                }
             }
             else
             {
@@ -227,10 +245,11 @@ namespace DatdevUlts.AnimationUtils
 
             if (!forceCrossFade && mixDuration > length - currentTime - OffsetEnd)
             {
+                mixDuration = length - currentTime - OffsetEnd * 2;
             }
 
             var animNameBefore = m_animName;
-
+            
             if (layer == 0)
             {
                 PausingLoop = false;
@@ -241,16 +260,9 @@ namespace DatdevUlts.AnimationUtils
 
             if (forceReplay || animNameBefore != m_animName)
             {
-                if (forceReplay)
-                {
-                    Animator.Play(animationName, layer, 0);
-                }
-                else
-                {
-                    Animator.Play(animationName, layer);
-                }
+                Animator.Play(animationName, layer);
             }
-
+            
 
             if (layer == 0)
             {
@@ -278,17 +290,17 @@ namespace DatdevUlts.AnimationUtils
 
         public void PostEvent(string eventName)
         {
-            TrackEvent?.Invoke(eventName);
+            AnimatorEvent.InvokePostEvent(eventName);
         }
 
         public void RegistEvent(Action<string> callBack)
         {
-            TrackEvent += callBack;
+            AnimatorEvent.InvokeRegistEvent(callBack);
         }
 
         public void RemoveEvent(Action<string> callBack)
         {
-            TrackEvent -= callBack;
+            AnimatorEvent.InvokeRemoveEvent(callBack);
         }
     }
 }
