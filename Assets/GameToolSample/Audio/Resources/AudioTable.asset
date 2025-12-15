@@ -13,234 +13,131 @@ MonoBehaviour:
   m_Name: AudioTable
   m_EditorClassIdentifier: 
   musicTracksSerializers:
-  - key: BG_Home
+  - key: BG_Music
     track:
       listAudio:
-      - {fileID: 8300000, guid: 9a20575b4f46f0b44a61e2006c2bdbf9, type: 3}
+      - {fileID: 8300000, guid: 5bb3926870c6f6343ac13dd42edaead3, type: 3}
       resourcePaths:
-      - 
-    isDuplicated: 0
-  - key: BG_Ingame
-    track:
-      listAudio:
-      - {fileID: 8300000, guid: 781ca3597c20c8b4aa2fe0eb59d9661f, type: 3}
-      - {fileID: 8300000, guid: 21ff3ba6ad1fa4348970fd34ee1c6454, type: 3}
-      - {fileID: 8300000, guid: ad48d8bb0f5aa65419d5b25227b71573, type: 3}
-      - {fileID: 8300000, guid: fd18629955754e747ba4e8d094449da1, type: 3}
-      - {fileID: 8300000, guid: 84d9cf4b5cb74464ba3de6f07bf0a511, type: 3}
-      resourcePaths:
-      - 
-      - 
-      - 
-      - 
-      - 
+      - Audio/bgMusic
     isDuplicated: 0
   soundTracksSerializers:
   - key: ButtonClick
     track:
       listAudio:
-      - {fileID: 8300000, guid: 16454ac42cac02c44bd86b754cb73b83, type: 3}
+      - {fileID: 8300000, guid: 7bd44df4a29c09a4c9dcf5caba8da780, type: 3}
       resourcePaths:
-      - 
+      - Audio/btnclick
     isFrequently: 1
     isDuplicated: 0
-  - key: CollectCoin
+  - key: blockclick
     track:
       listAudio:
-      - {fileID: 8300000, guid: d15f8c47aeaf88345be9866f9e49cf0c, type: 3}
+      - {fileID: 8300000, guid: 19e77385a1725f540b889614489831ef, type: 3}
       resourcePaths:
-      - 
+      - Audio/Block_Click
     isFrequently: 0
     isDuplicated: 0
-  - key: CollectDiamond
+  - key: CollectBlock
     track:
       listAudio:
-      - {fileID: 8300000, guid: d15f8c47aeaf88345be9866f9e49cf0c, type: 3}
+      - {fileID: 8300000, guid: b1fc8e8fb41b55d429380ae93f238e95, type: 3}
       resourcePaths:
-      - 
-    isFrequently: 0
-    isDuplicated: 0
-  - key: Tick
-    track:
-      listAudio:
-      - {fileID: 8300000, guid: d15f8c47aeaf88345be9866f9e49cf0c, type: 3}
-      resourcePaths:
-      - 
-    isFrequently: 0
-    isDuplicated: 0
-  - key: Lose
-    track:
-      listAudio:
-      - {fileID: 8300000, guid: 964604da668c0d3469083c780f97ab90, type: 3}
-      resourcePaths:
-      - 
-    isFrequently: 0
-    isDuplicated: 0
-  - key: Victory
-    track:
-      listAudio:
-      - {fileID: 8300000, guid: 7673ec5ee33c18d478160ab2651c209d, type: 3}
-      resourcePaths:
-      - 
-    isFrequently: 0
-    isDuplicated: 0
-  - key: SuccessReward
-    track:
-      listAudio:
-      - {fileID: 8300000, guid: 97b020c9d5535c640aad5e66310f21a8, type: 3}
-      resourcePaths:
-      - 
-    isFrequently: 0
-    isDuplicated: 0
-  - key: Merge3Tiles
-    track:
-      listAudio:
-      - {fileID: 8300000, guid: 17722c7e66b118a40bb33d36d7ffc58e, type: 3}
-      resourcePaths:
-      - 
-    isFrequently: 1
-    isDuplicated: 0
-  - key: OpenChest
-    track:
-      listAudio:
-      - {fileID: 8300000, guid: e32d04664923e8f4899cf1b1d205fb99, type: 3}
-      resourcePaths:
-      - 
-    isFrequently: 0
-    isDuplicated: 0
-  - key: Clock5s
-    track:
-      listAudio:
-      - {fileID: 8300000, guid: 1e47e54f42abe154987308c35a153368, type: 3}
-      resourcePaths:
-      - 
-    isFrequently: 0
-    isDuplicated: 0
-  - key: CoinChest
-    track:
-      listAudio:
-      - {fileID: 8300000, guid: 1a33db6f51a879c468d98c3839fb4526, type: 3}
-      resourcePaths:
-      - 
-    isFrequently: 0
-    isDuplicated: 0
-  - key: CoinShop
-    track:
-      listAudio:
-      - {fileID: 8300000, guid: 3c2598e6813a11049b81c55651aacbd1, type: 3}
-      resourcePaths:
-      - 
-    isFrequently: 0
-    isDuplicated: 0
-  - key: ExtraBox
-    track:
-      listAudio:
-      - {fileID: 8300000, guid: 88fe6c22fb3703a4db4915da6ca7df5f, type: 3}
-      resourcePaths:
-      - 
-    isFrequently: 0
-    isDuplicated: 0
-  - key: Fail
-    track:
-      listAudio:
-      - {fileID: 8300000, guid: 36f42ae275c517542a7f83fa34a821f9, type: 3}
-      resourcePaths:
-      - 
+      - Audio/CollectBlock
     isFrequently: 0
     isDuplicated: 0
   - key: Freeze
     track:
       listAudio:
-      - {fileID: 8300000, guid: f64ca3a518af55d48845fabd99f5ffe0, type: 3}
+      - {fileID: 8300000, guid: c4eb37f6d970e2a40ad4bd1a06c976bc, type: 3}
       resourcePaths:
-      - 
+      - Audio/Freeze Magical Curse
     isFrequently: 0
     isDuplicated: 0
-  - key: Lose1
+  - key: hammer
     track:
       listAudio:
-      - {fileID: 8300000, guid: 9c1967f5a697ef24cbcc122191902f6b, type: 3}
+      - {fileID: 8300000, guid: 0169898a7ea64a24c8df8ff04b4ea572, type: 3}
       resourcePaths:
-      - 
+      - Audio/hammer
     isFrequently: 0
     isDuplicated: 0
-  - key: Lose2Star
+  - key: lose
     track:
       listAudio:
-      - {fileID: 8300000, guid: 40d2bce969ebd784cb08edf0a2b86343, type: 3}
+      - {fileID: 8300000, guid: 2f57f7e3e6c733b4e8fd7a0f099eb0db, type: 3}
       resourcePaths:
-      - 
+      - Audio/lose
     isFrequently: 0
     isDuplicated: 0
-  - key: Lose3Fail
+  - key: magnet
     track:
       listAudio:
-      - {fileID: 8300000, guid: 894c9511d1eb7464e9af8ca801e04a09, type: 3}
+      - {fileID: 8300000, guid: c37c6ab8137eeda4f8eaca06cb93ae00, type: 3}
       resourcePaths:
-      - 
+      - Audio/magnet
     isFrequently: 0
     isDuplicated: 0
-  - key: Mission
+  - key: victory
     track:
       listAudio:
-      - {fileID: 8300000, guid: 4367c5a514c0b8a4d9217d60a0e92ab8, type: 3}
+      - {fileID: 8300000, guid: 09a3d5ab3f50fb940901c2df1f12cb2e, type: 3}
       resourcePaths:
-      - 
+      - Audio/victory
     isFrequently: 0
     isDuplicated: 0
-  - key: NewTiles
+  - key: ClaimCoin
     track:
       listAudio:
-      - {fileID: 8300000, guid: 0a4ac401d030b8c409b8d16e7b63d98c, type: 3}
+      - {fileID: 8300000, guid: 133de494ea9f11b4c8d6a7184a87fa77, type: 3}
       resourcePaths:
-      - 
+      - Audio/ClaimCoin
     isFrequently: 0
     isDuplicated: 0
-  - key: Return
+  - key: CoinSpawn
     track:
       listAudio:
-      - {fileID: 8300000, guid: da298d1a5b945424a891aa95524464d1, type: 3}
+      - {fileID: 8300000, guid: 101c141c72bd0784789d390ce6c9dae2, type: 3}
       resourcePaths:
-      - 
+      - Audio/coin_collect
     isFrequently: 0
     isDuplicated: 0
-  - key: StarWin
+  - key: block_put
     track:
       listAudio:
-      - {fileID: 8300000, guid: c7bd251d2629d7b48a7e4dc8536cc8d8, type: 3}
+      - {fileID: 8300000, guid: c6603f7d283da2040ad9b3691ae617cd, type: 3}
       resourcePaths:
-      - 
+      - Audio/Block_Put
     isFrequently: 0
     isDuplicated: 0
-  - key: TouchTile
+  - key: p_short
     track:
       listAudio:
-      - {fileID: 8300000, guid: d2718eacdad10fd4ea95ce7dabad5bf3, type: 3}
+      - {fileID: 8300000, guid: 1c1221436cf5e7449bb2053a9838630e, type: 3}
+      - {fileID: 8300000, guid: 776ed78605b62da4d85e66cfdfa03137, type: 3}
+      - {fileID: 8300000, guid: 253d18dc4d3c76a419ab4b7f20cd19f1, type: 3}
+      - {fileID: 8300000, guid: d94c96c85d0af714b8197e17c70098ea, type: 3}
+      - {fileID: 8300000, guid: e57a4f2bea6f2b54ebc9cfdb9fdc87be, type: 3}
       resourcePaths:
-      - 
-    isFrequently: 1
-    isDuplicated: 0
-  - key: Win1
-    track:
-      listAudio:
-      - {fileID: 8300000, guid: ddad320fd2af1c649b398e61c570d0e6, type: 3}
-      resourcePaths:
-      - 
+      - Audio/p_mid1
+      - Audio/p_mid2
+      - Audio/p_mid3
+      - Audio/p_mid4
+      - Audio/p_mid5
     isFrequently: 0
     isDuplicated: 0
-  - key: Win2
+  - key: p_long
     track:
       listAudio:
-      - {fileID: 8300000, guid: 2c993531fa643b743ae687f494eab06e, type: 3}
+      - {fileID: 8300000, guid: c340b5c22ee001d47a52ef1fc7f97421, type: 3}
+      - {fileID: 8300000, guid: 8fc709753faf33446b0fa2df39f9c4a6, type: 3}
+      - {fileID: 8300000, guid: aac67aced9a89324ea03aef929def8f7, type: 3}
+      - {fileID: 8300000, guid: e7e1df7f6fc94014e8e09197c433cd03, type: 3}
+      - {fileID: 8300000, guid: 93f37b09788f39346bd4d242dee79439, type: 3}
       resourcePaths:
-      - 
-    isFrequently: 0
-    isDuplicated: 0
-  - key: BoosterTime
-    track:
-      listAudio:
-      - {fileID: 8300000, guid: 4458b3ca1bc1aa84dafb3fa06f422d6a, type: 3}
-      resourcePaths:
-      - 
+      - Audio/p_long1
+      - Audio/p_long2
+      - Audio/p_long3
+      - Audio/p_long4
+      - Audio/p_long5
     isFrequently: 0
     isDuplicated: 0

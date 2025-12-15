@@ -3,7 +3,11 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 2
-  tags: []
+  tags:
+  - Corner
+  - BlockLayer
+  - Cell
+  - Direction
   layers:
   - Default
   - TransparentFX
@@ -11,12 +15,12 @@ TagManager:
   - 
   - Water
   - UI
+  - BlockGr
+  - ParticleSpawnerBlock
   - 
   - 
   - 
-  - 
-  - 
-  - 
+  - Liquid
   - 
   - 
   - 
@@ -40,6 +44,9 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Arrow
+    uniqueID: 2682409793
     locked: 0
   - name: UI
     uniqueID: 3538843087

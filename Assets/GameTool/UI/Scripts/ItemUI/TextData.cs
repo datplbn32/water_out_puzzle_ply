@@ -45,18 +45,6 @@ namespace GameTool.UI.Scripts.ItemUI
 
         void UpdateText()
         {
-            switch (textType)
-            {
-                case TextType.Coin:
-                    txtOut.text = AbbrevationUtility.AbbreviateNumber(GameToolSample.GameDataScripts.Scripts.GameData.Instance.CoinFake);
-                    break;
-                case TextType.Diamond:
-                    txtOut.text = AbbrevationUtility.AbbreviateNumber(GameToolSample.GameDataScripts.Scripts.GameData.Instance.DiamondFake);
-                    break;
-                case TextType.Level:
-                    txtOut.text = String.Format("Level: {0}", GameToolSample.GameDataScripts.Scripts.GameData.Instance.CurrentLevel);
-                    break;
-            }
         }
     }
 }

@@ -11,9 +11,12 @@ namespace GameToolSample.GamePlay.Manager
 {
     public class GameManager : LunaAPIBase
     {
-        public new static GameManager Instance => (GameManager)LunaAPIBase.Instance;
+        public new static GameManager Instance => (GameManager) LunaAPIBase.Instance;
+        
         [Header("COMPONENT")] [SerializeField] private GameModeName _gameMode = GameModeName.none;
         [SerializeField] private GamePlayState _gameplayStatus = GamePlayState.none;
+        private float _timePlay;
+        private float _timeStart;
 
         public GameModeName GameMode
         {
@@ -40,6 +43,8 @@ namespace GameToolSample.GamePlay.Manager
         [Header("VICTORY")] [Tooltip("-1 is disable")] [SerializeField]
         private float _delayShowPopupVictory;
 
+        [SerializeField] private eUIName _winPopup = eUIName.VictoryPopup;
+
         public float DelayShowPopupVictory
         {
             get => _delayShowPopupVictory;
@@ -49,7 +54,15 @@ namespace GameToolSample.GamePlay.Manager
 
         [Header("LOSE")] [Tooltip("-1 is disable")] [SerializeField]
         private float _delayShowPopupLose;
+
+        [SerializeField] private eUIName _losePopup = eUIName.LosePopup;
         private float _delayShowPopupLoseAfterDenyRevive;
+
+        public eUIName LosePopup
+        {
+            get => _losePopup;
+            set => _losePopup = value;
+        }
 
         public float DelayShowPopupLose
         {
@@ -65,6 +78,7 @@ namespace GameToolSample.GamePlay.Manager
 
 
         [Header("REVIVE")] [SerializeField] private bool _canRevive = true;
+        [SerializeField] private eUIName _revivePopup = eUIName.RevivePopup;
 
         [Tooltip("-1 is infinity")] [SerializeField]
         private int _amountRevive = -1;
@@ -119,12 +133,20 @@ namespace GameToolSample.GamePlay.Manager
         public virtual void PlayGame()
         {
             _gameplayStatus = GamePlayState.playing;
+            _timePlay = 0;
+            _timeStart = Time.time;
             TrackingPlaygame();
+        }
+
+        public void CalculateTimePlay()
+        {
+            _timePlay = Time.time - _timeStart;
         }
 
         public virtual void Victory()
         {
             _gameplayStatus = GamePlayState.victory;
+            CalculateTimePlay();
             ShowVictoryPopup();
             TrackingVictory();
         }
@@ -133,7 +155,7 @@ namespace GameToolSample.GamePlay.Manager
         {
             if (DelayShowPopupVictory >= 0)
             {
-                this.DelayedCall(DelayShowPopupVictory, () => { CanvasManager.Instance.Push(eUIName.WinPopup); });
+                this.DelayedCall(DelayShowPopupVictory, () => { CanvasManager.Instance.Push(_winPopup); });
             }
         }
 
@@ -146,6 +168,7 @@ namespace GameToolSample.GamePlay.Manager
             else
             {
                 _gameplayStatus = GamePlayState.lose;
+                CalculateTimePlay();
                 ShowLosePopup();
                 TrackingLoseEnd();
             }
@@ -167,7 +190,7 @@ namespace GameToolSample.GamePlay.Manager
         {
             if (DelayShowPopupLose >= 0)
             {
-                this.DelayedCall(DelayShowPopupLose, () => { CanvasManager.Instance.Push(eUIName.LosePopup); });
+                this.DelayedCall(DelayShowPopupLose, () => { CanvasManager.Instance.Push(_losePopup); });
             }
         }
 
@@ -190,17 +213,19 @@ namespace GameToolSample.GamePlay.Manager
         {
             if (DelayShowPopupRevive >= 0)
             {
-                this.DelayedCall(DelayShowPopupRevive, () => { CanvasManager.Instance.Push(eUIName.RevivePopup); });
+                this.DelayedCall(DelayShowPopupRevive, () => { CanvasManager.Instance.Push(_revivePopup); });
             }
         }
 
         public virtual void SkipLevel()
         {
+            CalculateTimePlay();
             TrackingSkip();
         }
 
         public virtual void ReplayLevel()
         {
+            CalculateTimePlay();
             TrackingReplay();
         }
 

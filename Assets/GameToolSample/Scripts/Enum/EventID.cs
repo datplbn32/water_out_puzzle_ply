@@ -17,6 +17,12 @@ namespace GameToolSample.Scripts.Enum
         Mute,
         Unmute,
         SafeAreaChange,
-        CheckLanguage
+        CheckLanguage,
+        BlockMove,
+        CheckGate,
+        CollectBlock,
+        ReleaseBlock,
+        UpdateBooster,
+        PickUpBlock
     }
 }

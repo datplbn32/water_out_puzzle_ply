@@ -137,138 +137,52 @@ MonoBehaviour:
   aspect: 0.5625
   refAspect: 0.5625
   fatCanvas: 0
-  fixedScaler: 0
-  fixedRefAspect: 0
-  SourceGameIsLanscape: 0
   AspectCam: 1.7777778
-  CurrentName: Iphone 7
   changeCamSize: 0
   changeCanvasScaler: 0
-  changeValueByAuto: 0
   Resolutions:
   - Name: Square Phone
     AspectCam: 1
     CamSize: 4
-    AutoCamSize: 0
-    CamSizeLanspace: 5.9
-    AutoCamSizeLanspace: 0
     PerspectiveSize: 60
-    AutoPerspectiveSize: 0
-    PerspectiveSizeLanspace: 60
-    AutoPerspectiveSizeLanspace: 0
     Match: 1
-    AutoMatch: 0
-    MatchLandscape: 1
-    AutoMatchLandscape: 0
   - Name: Fold 2 5G Tablet
     AspectCam: 1.2488688
     CamSize: 4
-    AutoCamSize: 0
-    CamSizeLanspace: 5.9
-    AutoCamSizeLanspace: 0
     PerspectiveSize: 60
-    AutoPerspectiveSize: 0
-    PerspectiveSizeLanspace: 60
-    AutoPerspectiveSizeLanspace: 0
     Match: 1
-    AutoMatch: 0
-    MatchLandscape: 1
-    AutoMatchLandscape: 0
   - Name: Ipad
     AspectCam: 1.3339844
     CamSize: 5
-    AutoCamSize: 0
-    CamSizeLanspace: 5.9
-    AutoCamSizeLanspace: 0
     PerspectiveSize: 60
-    AutoPerspectiveSize: 0
-    PerspectiveSizeLanspace: 60
-    AutoPerspectiveSizeLanspace: 0
     Match: 1
-    AutoMatch: 0
-    MatchLandscape: 1
-    AutoMatchLandscape: 0
   - Name: Iphone 7
     AspectCam: 1.7777778
     CamSize: 6
-    AutoCamSize: 0
-    CamSizeLanspace: 5.9
-    AutoCamSizeLanspace: 0
     PerspectiveSize: 60
-    AutoPerspectiveSize: 0
-    PerspectiveSizeLanspace: 60
-    AutoPerspectiveSizeLanspace: 0
     Match: 0.5
-    AutoMatch: 0
-    MatchLandscape: 1
-    AutoMatchLandscape: 0
   - Name: Iphone XS Max
     AspectCam: 2.1662223
     CamSize: 6
-    AutoCamSize: 0
-    CamSizeLanspace: 5.9
-    AutoCamSizeLanspace: 0
     PerspectiveSize: 60
-    AutoPerspectiveSize: 0
-    PerspectiveSizeLanspace: 60
-    AutoPerspectiveSizeLanspace: 0
     Match: 0.3
-    AutoMatch: 0
-    MatchLandscape: 1
-    AutoMatchLandscape: 0
   - Name: Redmi Note 10s
     AspectCam: 2.222222
     CamSize: 6
-    AutoCamSize: 0
-    CamSizeLanspace: 5.9
-    AutoCamSizeLanspace: 0
     PerspectiveSize: 60
-    AutoPerspectiveSize: 0
-    PerspectiveSizeLanspace: 60
-    AutoPerspectiveSizeLanspace: 0
     Match: 0.2
-    AutoMatch: 0
-    MatchLandscape: 1
-    AutoMatchLandscape: 0
   - Name: Z Flip 3
     AspectCam: 2.4444444
     CamSize: 6.5
-    AutoCamSize: 0
-    CamSizeLanspace: 5.9
-    AutoCamSizeLanspace: 0
     PerspectiveSize: 60
-    AutoPerspectiveSize: 0
-    PerspectiveSizeLanspace: 60
-    AutoPerspectiveSizeLanspace: 0
     Match: 0.2
-    AutoMatch: 0
-    MatchLandscape: 1
-    AutoMatchLandscape: 0
   - Name: Fold2 5G Phone
     AspectCam: 2.76875
     CamSize: 6.5
-    AutoCamSize: 0
-    CamSizeLanspace: 5.9
-    AutoCamSizeLanspace: 0
     PerspectiveSize: 60
-    AutoPerspectiveSize: 0
-    PerspectiveSizeLanspace: 60
-    AutoPerspectiveSizeLanspace: 0
     Match: 0
-    AutoMatch: 0
-    MatchLandscape: 1
-    AutoMatchLandscape: 0
   - Name: Long Phone
     AspectCam: 3
     CamSize: 6.5
-    AutoCamSize: 0
-    CamSizeLanspace: 5.9
-    AutoCamSizeLanspace: 0
     PerspectiveSize: 60
-    AutoPerspectiveSize: 0
-    PerspectiveSizeLanspace: 60
-    AutoPerspectiveSizeLanspace: 0
     Match: 0
-    AutoMatch: 0
-    MatchLandscape: 1
-    AutoMatchLandscape: 0

@@ -9,6 +9,7 @@ namespace GameToolSample.UIManager
         LosePopup,
         NativeFull,
         EndCard,
+        TimeLose
     }
 
     public enum eUIType

@@ -1,7 +1,7 @@
 ﻿using DG.Tweening;
+using GameTool.Audio;
 using GameTool.Audio.Scripts;
 using GameToolSample.Audio;
-using LunaTool;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
@@ -11,9 +11,8 @@ namespace GameTool.UI.Scripts.ItemUI
     {
         public Vector3 startScale;
         public Vector3 endScale;
-        public bool useAudio = true;
-        public bool useScaleEffect = true;
-        public AudioClip clip;
+        [SerializeField] bool useAudio = true;
+        [SerializeField] bool useScaleEffect = true;
 
 #if UNITY_EDITOR
         private void OnValidate()
@@ -22,7 +21,7 @@ namespace GameTool.UI.Scripts.ItemUI
             if (useScaleEffect)
             {
                 startScale = transform.localScale;
-                endScale = new Vector3(startScale.x - 0.05f, startScale.y - 0.05f, startScale.z);
+                endScale = new Vector3(startScale.x - 0.05f, startScale.y - 0.05f,startScale.z);
             }
             else
             {
@@ -34,21 +33,13 @@ namespace GameTool.UI.Scripts.ItemUI
         {
             if (useScaleEffect)
             {
-                transform.DOScale(endScale, 0.05f);
+                transform.DOScale(endScale, 0.05f).SetEase(Ease.Linear).SetUpdate(true);
             }
-
             if (useAudio)
             {
                 if (AudioManager.IsInstanceValid())
                 {
-                    if (!clip)
-                    {
-                        AudioManager.Instance.Shot(eSoundName.ButtonClick);
-                    }
-                    else
-                    {
-                        AudioManager.Instance.Shot(clip);
-                    }
+                    AudioManager.Instance.Shot(eSoundName.ButtonClick);
                 }
             }
         }
@@ -57,16 +48,9 @@ namespace GameTool.UI.Scripts.ItemUI
         {
             if (useScaleEffect)
             {
-                transform.DOScale(startScale, 0.1f);
+                transform.DOScale(startScale, 0.1f).SetEase(Ease.Linear).SetUpdate(true);
             }
         }
 
-        private void OnEnable()
-        {
-            if (useScaleEffect)
-            {
-                transform.localScale = startScale;
-            }
-        }
     }
 }
