@@ -96,12 +96,12 @@ namespace Kako.CameraFit
             {
                 Vector3 horizontalCenter = (positionData.LeftMost + positionData.RightMost) * 0.5f;
                 Vector3 verticalCenter = (positionData.UpMost + positionData.DownMost) * 0.5f;
-                Vector3 center = horizontalCenter.GetProjectionPoint(verticalCenter, camTransform.up);
-                focusedPosition = center.GetProjectionPoint(camTransform);
+                Vector3 center = VectorExtensions.GetProjectionPoint(horizontalCenter, verticalCenter, camTransform.up);
+                focusedPosition = VectorExtensions.GetProjectionPoint(center, camTransform);
             }
             else
             {
-                focusedPosition = focus.Value.GetProjectionPoint(camTransform);
+                focusedPosition = VectorExtensions.GetProjectionPoint(focus.Value, camTransform);
             }
 
             float backMostDistance = cam.transform.InverseTransformPoint(positionData.BackMost).z-1;
@@ -152,12 +152,12 @@ namespace Kako.CameraFit
             {
                 Ray rayCenter = new Ray(focus.Value, -camTransform.forward);
                 List<Vector3> intersectionPoints = new List<Vector3>();
-                if (orientation is CameraFitOrientation.Horizontal or CameraFitOrientation.Automatic)
+                if (orientation == CameraFitOrientation.Horizontal || orientation == CameraFitOrientation.Automatic)
                 {
                     intersectionPoints.Add(GetIntersectionPoint(rayCenter, rayLeft));
                     intersectionPoints.Add(GetIntersectionPoint(rayCenter, rayRight));
                 }
-                if (orientation is CameraFitOrientation.Vertical or CameraFitOrientation.Automatic)
+                if (orientation == CameraFitOrientation.Vertical || orientation == CameraFitOrientation.Automatic)
                 {
                     intersectionPoints.Add(GetIntersectionPoint(rayCenter, rayUp));
                     intersectionPoints.Add(GetIntersectionPoint(rayCenter, rayDown));

@@ -5,7 +5,7 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 0
-    path: Assets/GameToolSample/Scenes/SampleScene.unity
-    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 1
+    path: Assets/_ProjectTemplate/Scenes/GamePlay.unity
+    guid: 5697b61cda36b8946ba0dcb9ae0f85e5
   m_configObjects: {}

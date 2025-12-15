@@ -665,7 +665,6 @@ namespace DG.Tweening
             DOTween.Complete(GetTweenTarget());
         }
 
-#if UNITY_EDITOR
         /// <summary>
         /// Sends to the given time (and pauses) all the tweens whose target-id is the one set by this animation
         /// </summary>
@@ -678,7 +677,6 @@ namespace DG.Tweening
         /// <param name="time">Time to send the tween to</param>
         public override void DOGotoAndPlay(float time)
         { DOGoto(time, true); }
-#endif
         void DOGoto(float time, bool andPlay)
         {
             _tmpTweens.Clear();

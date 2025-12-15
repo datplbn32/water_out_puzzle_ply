@@ -14,6 +14,7 @@ namespace GameToolSample.Audio
         p_long,
         CollectBlock,
         blockclick,
-        block_put
+        block_put,
+        victory
     }
 }

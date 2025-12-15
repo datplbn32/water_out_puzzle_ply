@@ -14,9 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   ListLayer: 
   Serializers:
-  - key: 
+  - key: VictoryPopup
     settingUI:
-      UIType: 0
-      baseUI: {fileID: 3746711819652261224, guid: 92ebea078950d8a4c8ebf41e7845f3ef, type: 3}
-      resourcePath: 
+      UIType: 1
+      baseUI: {fileID: 4267303644296944228, guid: 6b3478a4bb4c69e4e9265eaef6f81875, type: 3}
+      resourcePath: UI/VictoryPopup
+    isDuplicatedKey: 0
+  - key: LosePopup
+    settingUI:
+      UIType: 1
+      baseUI: {fileID: 8580857771569315849, guid: 5016ed6ef37e3da4aa10429de5e1ef05, type: 3}
+      resourcePath: UI/LosePopup
     isDuplicatedKey: 0

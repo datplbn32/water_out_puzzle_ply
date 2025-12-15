@@ -5,7 +5,7 @@ namespace Kako.Utilities
 {
     public static class CameraExtensions
     {
-        public static void Focus(this Camera cam, Vector3 worldPosition) => cam.transform.position = worldPosition.GetProjectionPoint(cam.transform);
+        public static void Focus(this Camera cam, Vector3 worldPosition) => cam.transform.position = VectorExtensions.GetProjectionPoint(worldPosition, cam.transform);
         public static float GetZoom(this Camera cam) => cam.orthographic ? cam.orthographicSize : cam.fieldOfView;
         public static void SetZoom(this Camera cam, float amount)
         {
@@ -42,18 +42,16 @@ namespace Kako.Utilities
 
             if (cam.orthographic)
             {
-                Vector2 viewportPoint = edge is CameraEdges.Left or CameraEdges.Bottom
-                    ? new Vector2(0, 0)
-                    : new Vector2(1, 1);
-                Vector3 edgePoint = worldPosition.GetProjectionPoint(cam.ViewportToWorldPoint(viewportPoint), normal);
+                Vector2 viewportPoint = (edge == CameraEdges.Left || edge == CameraEdges.Bottom) ? new Vector2(0, 0) : new Vector2(1, 1);
+                Vector3 edgePoint = VectorExtensions.GetProjectionPoint(worldPosition, cam.ViewportToWorldPoint(viewportPoint), normal);
                 return edgePoint;
             }
             else
             {
-                Vector3 projection = worldPosition.GetProjectionPoint(camTransform.position, normal);
-                float distanceToCamera = Vector3.Distance(worldPosition.GetProjectionPoint(camTransform), worldPosition);
+                Vector3 projection = VectorExtensions.GetProjectionPoint(worldPosition, camTransform.position, normal);
+                float distanceToCamera = Vector3.Distance(VectorExtensions.GetProjectionPoint(worldPosition, camTransform), worldPosition);
 
-                Vector3 edgePoint = projection + normal * (distanceToCamera * Mathf.Tan((edge is CameraEdges.Left or CameraEdges.Right
+                Vector3 edgePoint = projection + normal * (distanceToCamera * Mathf.Tan(((edge == CameraEdges.Left || edge == CameraEdges.Right)
                                                                   ? cam.GetHorizontalFow()
                                                                   : cam.fieldOfView) * 0.5f * Mathf.Deg2Rad));
                 return edgePoint;
