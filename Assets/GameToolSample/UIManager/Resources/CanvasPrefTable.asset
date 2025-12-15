@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b4bd13ab8b16450f8aa26387771d48d, type: 3}
   m_Name: CanvasPrefTable
   m_EditorClassIdentifier: 
-  ListLayer: 
+  ListLayer: 000000000100000002000000
   Serializers:
   - key: VictoryPopup
     settingUI:

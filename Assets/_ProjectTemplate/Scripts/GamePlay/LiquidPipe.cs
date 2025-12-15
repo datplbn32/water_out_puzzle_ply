@@ -13,7 +13,7 @@ namespace _ProjectTemplate.GamePlay
 
         public void SetColor(ColorId color)
         {
-            _meshRenderer.sharedMaterial = ColorInfoCollection.Instance.DictColorInfos[color].MaterialBlock;
+            _meshRenderer.sharedMaterial = ColorInfoCollection.Instance.GetColorInfo(color).MaterialBlock;
             if (color == ColorId.none)
             {
                 _meshRenderer.sharedMaterial = _materialNone;

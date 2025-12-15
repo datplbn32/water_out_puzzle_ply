@@ -39,9 +39,8 @@ namespace _ProjectTemplate.UI
         public GameObject _objectNormal;
         public GameObject _objectBoosterTut;
 
-        protected override void Awake()
+        private void Start()
         {
-            base.Awake();
             IdleTime();
         }
 

@@ -205,7 +205,7 @@ Material:
     - _WorkflowMode: 1
     - _ZWrite: 1
     m_Colors:
-    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _BaseColor: {r: 0.5647059, g: 0.5647059, b: 0.5647059, a: 0.5529412}
     - _Color: {r: 0.62264144, g: 0.029649593, b: 0, a: 1}
     - _EmissionColor: {r: 0.3301887, g: 0.3301887, b: 0.3301887, a: 1}
     - _HColor: {r: 1, g: 1, b: 1, a: 1}

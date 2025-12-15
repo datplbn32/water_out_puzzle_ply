@@ -1,4 +1,6 @@
 ﻿using System;
+using System.Collections.Generic;
+using System.Linq;
 using GameTool.Assistants.DictionarySerialize;
 using UnityEditor;
 using UnityEngine;
@@ -8,12 +10,24 @@ namespace _ProjectTemplate.SO
 {
     public class ColorInfoCollection : ScriptableObject
     {
-        public static ColorInfoCollection Instance => Resources.Load<ColorInfoCollection>("SO/ColorInfoCollection");
-        
-        [SerializeField] private Dict<ColorId, ColorInfo> _dictColorInfos;
+        public static ColorInfoCollection Instance
+        {
+            get
+            {
+                return Resources.Load<ColorInfoCollection>("SO/ColorInfoCollection");
+            }
+        }
+
+        [SerializeField] private Dict<ColorId, ColorInfo> _dictColorInfos = new Dict<ColorId, ColorInfo>();
+        [SerializeField] private List<ColorInfo> _listColorInfos = new List<ColorInfo>();
         [SerializeField] private Material _iceMat;
 
-        public Dict<ColorId, ColorInfo> DictColorInfos => _dictColorInfos;
+        public List<ColorInfo> ListColorInfos => _listColorInfos;
+
+        public ColorInfo GetColorInfo(ColorId colorId)
+        {
+            return _listColorInfos.First(info => info.ColorId == colorId);
+        }
 
         public Material IceMat => _iceMat;
 
@@ -46,6 +60,7 @@ namespace _ProjectTemplate.SO
     [Serializable]
     public class ColorInfo
     {
+        [SerializeField] private ColorId _colorId;
         [SerializeField] private Material _materialGate;
         [SerializeField] private Material _materialGateArrow;
         [SerializeField] private Material _materialBlock;
@@ -62,6 +77,12 @@ namespace _ProjectTemplate.SO
         {
             get => _materialGlass;
             set => _materialGlass = value;
+        }
+
+        public ColorId ColorId
+        {
+            get => _colorId;
+            set => _colorId = value;
         }
 
         public Material MaterialLiquid

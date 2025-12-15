@@ -26,6 +26,7 @@ Material:
     m_Ints: []
     m_Floats: []
     m_Colors:
-    - _Tint: {r: 1, g: 0.29474017, b: 0, a: 1}
+    - _FillAmount: {r: 0, g: -2.83, b: 0, a: 0}
+    - _Tint: {r: 0.9137255, g: 0.5019608, b: 0.33333334, a: 1}
     - _TopColor: {r: 0.62352943, g: 0.18154977, b: 0, a: 1}
   m_BuildTextureStacks: []

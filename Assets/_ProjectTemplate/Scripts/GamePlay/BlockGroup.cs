@@ -198,8 +198,8 @@ namespace _ProjectTemplate.GamePlay
                 var block = _layerObject;
                 block.gameObject.SetActive(true);
 
-                _layerGlass.sharedMaterial = ColorInfoCollection.Instance.DictColorInfos[_colorId].MaterialGlass;
-                _layerBorder.sharedMaterial = ColorInfoCollection.Instance.DictColorInfos[_colorId].MaterialBlock;
+                _layerGlass.sharedMaterial = ColorInfoCollection.Instance.GetColorInfo(_colorId).MaterialGlass;
+                _layerBorder.sharedMaterial = ColorInfoCollection.Instance.GetColorInfo(_colorId).MaterialBlock;
             }
             else
             {
@@ -386,11 +386,11 @@ namespace _ProjectTemplate.GamePlay
 
         private Material GetMatGlass()
         {
-            var mat = ColorInfoCollection.Instance.DictColorInfos[_colorId].MaterialGlass;
+            var mat = ColorInfoCollection.Instance.GetColorInfo(_colorId).MaterialGlass;
 
             if (_colorIdChild != ColorId.none)
             {
-                mat = ColorInfoCollection.Instance.DictColorInfos[_colorIdChild].MaterialGlass;
+                mat = ColorInfoCollection.Instance.GetColorInfo(_colorIdChild).MaterialGlass;
             }
 
             return mat;
@@ -398,17 +398,17 @@ namespace _ProjectTemplate.GamePlay
 
         private Material GetMatLiquid()
         {
-            var mat = ColorInfoCollection.Instance.DictColorInfos[_colorId].MaterialLiquid;
+            var mat = ColorInfoCollection.Instance.GetColorInfo(_colorId).MaterialLiquid;
             return mat;
         }
 
         private Material GetMatBlock()
         {
-            var mat = ColorInfoCollection.Instance.DictColorInfos[_colorId].MaterialBlock;
+            var mat = ColorInfoCollection.Instance.GetColorInfo(_colorId).MaterialBlock;
 
             if (_colorIdChild != ColorId.none)
             {
-                mat = ColorInfoCollection.Instance.DictColorInfos[_colorIdChild].MaterialBlock;
+                mat = ColorInfoCollection.Instance.GetColorInfo(_colorIdChild).MaterialBlock;
             }
 
             return mat;

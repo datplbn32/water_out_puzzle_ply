@@ -180,7 +180,7 @@ Material:
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
     - _SpecularMapType: 0
-    - _SpecularRoughness: 0.15
+    - _SpecularRoughness: 0.023
     - _SpecularToonSize: 0.25
     - _SpecularToonSmoothness: 0.05
     - _SpecularType: 0
@@ -205,7 +205,7 @@ Material:
     - _WorkflowMode: 1
     - _ZWrite: 1
     m_Colors:
-    - _BaseColor: {r: 1, g: 0.93155754, b: 0.1273585, a: 1}
+    - _BaseColor: {r: 0.5943396, g: 0.55266446, b: 0.047659315, a: 1}
     - _Color: {r: 0.62264144, g: 0.029649593, b: 0, a: 1}
     - _EmissionColor: {r: 0.38679248, g: 0.27119932, b: 0, a: 1}
     - _HColor: {r: 1, g: 1, b: 1, a: 1}

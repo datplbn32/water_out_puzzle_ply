@@ -16,7 +16,7 @@ namespace _ProjectTemplate.GamePlay
 
         public void SetColor(ColorId colorId)
         {
-            _meshRenderer.sharedMaterial = ColorInfoCollection.Instance.DictColorInfos[colorId].MaterialWaterSplash;
+            _meshRenderer.sharedMaterial = ColorInfoCollection.Instance.GetColorInfo(colorId).MaterialWaterSplash;
         }
 
         public float OffsetCell => _offsetCell;

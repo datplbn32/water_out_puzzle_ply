@@ -218,20 +218,6 @@ namespace DatdevUlts.AnimationUtils
             Action onStart = null, Action onEnd = null, int layer = 0, bool quiet = true, bool protectEnd = true,
             bool forceCrossFade = true, bool forceReplay = false)
         {
-            var has = Animator.HasState(layer, Animator.StringToHash(animationName));
-            if (!has)
-            {
-                if (!quiet)
-                {
-                    if (_enableLog)
-                    {
-                        Debug.LogError($"State {animationName} of layer {layer} is NULL");
-                    }
-
-                    return;
-                }
-            }
-
             if (mixDuration <= -0.5f)
             {
                 mixDuration = _defaultMixDuration;

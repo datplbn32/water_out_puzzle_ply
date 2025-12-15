@@ -8,7 +8,7 @@ using Random = UnityEngine.Random;
 namespace GameTool.Assistants.DictionarySerialize
 {
     [Serializable]
-    public class Dict<TKey, TValue> : IDictionary<TKey, TValue>, ISerializationCallbackReceiver
+    public class Dict<TKey, TValue>
     {
         [Serializable]
         public class _SerialKVPair<TKeyx, TValuex>
@@ -31,11 +31,6 @@ namespace GameTool.Assistants.DictionarySerialize
         public IEnumerator<KeyValuePair<TKey, TValue>> GetEnumerator()
         {
             return dict.GetEnumerator();
-        }
-
-        IEnumerator IEnumerable.GetEnumerator()
-        {
-            return GetEnumerator();
         }
 
         public void Add(KeyValuePair<TKey, TValue> item)
@@ -107,7 +102,11 @@ namespace GameTool.Assistants.DictionarySerialize
 
         public TValue this[TKey key]
         {
-            get => dict[key];
+            get
+            {
+                return list.First(pair => pair.key.Equals(key)).value;
+                return dict[key];
+            }
             set => dict[key] = value;
         }
 
@@ -249,6 +248,18 @@ namespace GameTool.Assistants.DictionarySerialize
                     dict.Add(list[i].key, list[i].value);
                 }
             }
+        }
+
+        private bool _initialized;
+        
+        public void Init()
+        {
+            if (_initialized)
+            {
+                return;
+            }
+            OnAfterDeserialize();
+            _initialized = true;
         }
     }
 }

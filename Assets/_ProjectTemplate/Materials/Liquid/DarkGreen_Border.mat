@@ -19,7 +19,7 @@ Material:
   - _EMISSION
   m_InvalidKeywords:
   - TCP2_UV_NORMALS_FULL
-  m_LightmapFlags: 2
+  m_LightmapFlags: 6
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
   m_CustomRenderQueue: -1
@@ -180,7 +180,7 @@ Material:
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
     - _SpecularMapType: 0
-    - _SpecularRoughness: 0.15
+    - _SpecularRoughness: 0.107
     - _SpecularToonSize: 0.25
     - _SpecularToonSmoothness: 0.05
     - _SpecularType: 0
@@ -205,9 +205,9 @@ Material:
     - _WorkflowMode: 1
     - _ZWrite: 1
     m_Colors:
-    - _BaseColor: {r: 0.03706836, g: 0.46226418, b: 0.08200771, a: 1}
+    - _BaseColor: {r: 0.025453908, g: 0.41509432, b: 0.06835008, a: 1}
     - _Color: {r: 0.62264144, g: 0.029649593, b: 0, a: 1}
-    - _EmissionColor: {r: 0, g: 0.14901961, b: 0.012276031, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _HColor: {r: 1, g: 1, b: 1, a: 1}
     - _MatCapColor: {r: 1, g: 1, b: 1, a: 1}
     - _OutlineColor: {r: 0, g: 0, b: 0, a: 1}

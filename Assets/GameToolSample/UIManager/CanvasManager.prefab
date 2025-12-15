@@ -134,10 +134,10 @@ MonoBehaviour:
   mainRect: {fileID: 3201443130840268616}
   scaler: {fileID: 3201443130840268618}
   cam: {fileID: 0}
-  aspect: 0.5625
+  aspect: 0.87852114
   refAspect: 0.5625
   fatCanvas: 0
-  AspectCam: 1.7777778
+  AspectCam: 1.1382766
   changeCamSize: 0
   changeCanvasScaler: 0
   Resolutions:

@@ -145,7 +145,6 @@ namespace GameTool.UI.Scripts.CanvasPopup
             aspect = (float)Screen.width / Screen.height;
 #endif
             IsInvert = aspect < 1f;
-#if UNITY_LUNA
             if(lastAspect != aspect){
                 lastAspect = aspect;
                 if (IsInvert) 
@@ -153,7 +152,6 @@ namespace GameTool.UI.Scripts.CanvasPopup
                 else 
                     this.PostEvent(EventID.OnLandcrapeChange);
             }
-#endif
             if (scaler)
             {
                 scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
@@ -206,42 +204,7 @@ namespace GameTool.UI.Scripts.CanvasPopup
                 ChangeAll();
             }
         }
-#if !UNITY_LUNA
-        private void OnValidate()
-        {
-            ChangeAll();
-        }
-
-        private void OnDrawGizmos()
-        {
-            if (cam)
-            {
-                if (Math.Abs(cam.aspect - aspect) > 0.01f)
-                {
-                    ChangeAll();
-                }
-            }
-            else
-            {
-                ChangeAll();
-            }
-        }
-
-        private void OnGUI()
-        {
-            if (cam)
-            {
-                if (Math.Abs(cam.aspect - aspect) > 0.01f)
-                {
-                    ChangeAll();
-                }
-            }
-            else
-            {
-                ChangeAll();
-            }
-        }
-#endif
+        
         [ContextMenu("Fix cam zide follow screen")]
         private void FixCamSizeFollowScreen()
         {

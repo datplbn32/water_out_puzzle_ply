@@ -23,6 +23,8 @@ namespace GameToolSample.Scripts.Enum
         CollectBlock,
         ReleaseBlock,
         UpdateBooster,
-        PickUpBlock
+        PickUpBlock,
+        OnPortraitChange,
+        OnLandcrapeChange
     }
 }

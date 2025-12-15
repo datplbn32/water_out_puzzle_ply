@@ -1098,6 +1098,12 @@ namespace DatdevUlts.Ults
         {
             return (RectTransform)component.transform;
         }
+        
+        public static Vector3 ClosestPointOnPlane(Plane plane, Vector3 point)
+        {
+            float num = Vector3.Dot(plane.normal, point) + plane.distance;
+            return point - plane.normal * num;
+        }
     }
 
     public static class RendererUtils

@@ -1,6 +1,4 @@
-﻿using System;
-using GameTool.Assistants.DesignPattern;
-using GameTool.Assistants.Helper;
+﻿using GameTool.Assistants.DesignPattern;
 using GameToolSample.Scripts.Enum;
 using TMPro;
 using UnityEngine;

@@ -137,7 +137,7 @@ Material:
     - _ClearCoatSmoothness: 0
     - _Cull: 0
     - _CutAlpha: 0
-    - _CutAlphaInvert: 0.905
+    - _CutAlphaInvert: 0.148
     - _CutNoiseAlpha: 0.01
     - _Cutoff: 0
     - _DetailAlbedoMapScale: 1
@@ -227,7 +227,7 @@ Material:
     - _WorkflowMode: 1
     - _ZWrite: 1
     m_Colors:
-    - _BaseColor: {r: 0.15686274, g: 0.80642956, b: 1, a: 1}
+    - _BaseColor: {r: 0.025542913, g: 0.60310096, b: 0.7735849, a: 1}
     - _Color: {r: 0.62264144, g: 0.029649593, b: 0, a: 1}
     - _EmissionColor: {r: 0.34901962, g: 0.34901962, b: 0.34901962, a: 1}
     - _HColor: {r: 1, g: 1, b: 1, a: 1}

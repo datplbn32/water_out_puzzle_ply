@@ -2628,7 +2628,6 @@ GameObject:
   m_Component:
   - component: {fileID: 5535031293338781716}
   - component: {fileID: 5223441016536355418}
-  - component: {fileID: 293286278196071761}
   m_Layer: 0
   m_Name: TubeGate
   m_TagString: Untagged
@@ -2667,6 +2666,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dcdd34e2e7544a59a12e1068d72665d5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _listLiquidData: []
   _colorId: 6
   _typeGate: 0
   _meshRenderer: {fileID: 7632776504840446078}
@@ -2678,9 +2678,6 @@ MonoBehaviour:
   _isCloseMetalGate: 1
   _metalGate: {fileID: 0}
   _textIce: {fileID: 0}
-  _lockElement: {fileID: 0}
-  _twinGate: {fileID: 0}
-  _listLiquidData: []
   _liquidPipePref: {fileID: 2587506411680745689, guid: 2cb8d0a4d889a564e8f69d3619830726, type: 3}
   _listLiquidPipe:
   - {fileID: 0}
@@ -2691,20 +2688,6 @@ MonoBehaviour:
   - {fileID: 3536318524218935244}
   - {fileID: 5765138063567395771}
   _isDestroying: 0
---- !u!114 &293286278196071761
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7100959889732615013}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3297e6cd34154ae88b13cf4c3d5db46f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  prefabId: 0
-  currentColor: {r: 1, g: 1, b: 1, a: 1}
 --- !u!1 &7283801921552274040
 GameObject:
   m_ObjectHideFlags: 0

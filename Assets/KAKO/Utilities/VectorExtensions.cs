@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using DatdevUlts.Ults;
+using UnityEngine;
 
 namespace Kako.Utilities
 {
@@ -12,7 +13,7 @@ namespace Kako.Utilities
 		public static Vector3 GetProjectionPoint(Vector3 position, Vector3 planeCenter, Vector3 planeNormal)
 		{
 			Plane plane = new Plane(planeNormal, planeCenter);
-			return plane.ClosestPointOnPlane(position);
+			return TransformUlts.ClosestPointOnPlane(plane, position);
 		}
 		public static Bounds GetBounds(Vector3[] positions)
 		{

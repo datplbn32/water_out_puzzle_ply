@@ -132,11 +132,11 @@ namespace _ProjectTemplate.GamePlay
             {
                 startPos -= _listLiquidData[i].Amount * 2;
             }
-            var liquid = Instantiate(_liquidPipePref, _liquidPipeParent);
-            liquid.SetColor(ColorId.none);
-            liquid.SetAmount(50, startPos);
-            _listLiquidPipe.Add(liquid);
-            _liquidPipeLast = liquid;
+            // var liquid = Instantiate(_liquidPipePref, _liquidPipeParent);
+            // liquid.SetColor(ColorId.none);
+            // liquid.SetAmount(50, startPos);
+            // _listLiquidPipe.Add(liquid);
+            _liquidPipeLast = _listLiquidPipe[_listLiquidPipe.Count - 1];
             
             if (Vector3.Angle(transform.forward, Vector3.up) <= 10)
             {
@@ -203,7 +203,7 @@ namespace _ProjectTemplate.GamePlay
         private void UpdateMaterial()
         {
             var mats = _meshRenderer.sharedMaterials;
-            mats[0] = ColorInfoCollection.Instance.DictColorInfos[_colorId].MaterialBlock;
+            mats[0] = ColorInfoCollection.Instance.GetColorInfo(_colorId).MaterialBlock;
             if (_countIce > 0)
             {
                 mats[0] = ColorInfoCollection.Instance.IceMat;
@@ -381,7 +381,7 @@ namespace _ProjectTemplate.GamePlay
                         liquidPipe.gameObject.SetActive(false);
                     }
 
-                    var materialBlock = ColorInfoCollection.Instance.DictColorInfos[_colorId].MaterialBlock;
+                    var materialBlock = ColorInfoCollection.Instance.GetColorInfo(_colorId).MaterialBlock;
                     DOVirtual.Color(_meshRenderer.material.GetColor(BaseColorShaderId),
                         materialBlock.GetColor(BaseColorShaderId), 0.3f,
                         value => { _meshRenderer.material.SetColor(BaseColorShaderId, value); });
@@ -453,7 +453,7 @@ namespace _ProjectTemplate.GamePlay
 
                     if (!_currentWaterFall)
                     {
-                        var materialBlock = ColorInfoCollection.Instance.DictColorInfos[_colorId].MaterialBlock;
+                        var materialBlock = ColorInfoCollection.Instance.GetColorInfo(_colorId).MaterialBlock;
                         DOVirtual.Color(_meshRenderer.material.GetColor(BaseColorShaderId),
                             materialBlock.GetColor(BaseColorShaderId), 0.3f,
                             value => { _meshRenderer.material.SetColor(BaseColorShaderId, value); });
@@ -505,7 +505,7 @@ namespace _ProjectTemplate.GamePlay
                             value => { _currentWaterFall.MeshRenderer.material.SetFloat(MinCutNoiseShaderId, value); });
                         this.DelayedCall(duration - delay, () =>
                         {
-                            var materialBlock = ColorInfoCollection.Instance.DictColorInfos[_colorId].MaterialBlock;
+                            var materialBlock = ColorInfoCollection.Instance.GetColorInfo(_colorId).MaterialBlock;
                             DOVirtual.Color(_meshRenderer.material.GetColor(BaseColorShaderId),
                                 materialBlock.GetColor(BaseColorShaderId), 0.3f,
                                 value => { _meshRenderer.material.SetColor(BaseColorShaderId, value); });

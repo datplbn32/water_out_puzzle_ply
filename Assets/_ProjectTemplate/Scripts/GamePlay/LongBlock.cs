@@ -16,6 +16,8 @@ namespace _ProjectTemplate.GamePlay
 
         private void Start()
         {
+            return;
+            
             if (_isMid)
             {
                 transform.localScale -= new Vector3(0.25f, 0, 0);

@@ -1,6 +1,8 @@
-﻿using System.Collections.Generic;
+﻿using System;
+using System.Collections.Generic;
 using DatdevUlts.AnimationUtils;
 using GameTool.UI.Scripts.CanvasPopup;
+using GameToolSample.GamePlay.Manager;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -19,6 +21,11 @@ namespace _ProjectTemplate.UI
         private void OnEnable()
         {
             _animator.SetAnimation("OpenPopup", false);
+        }
+
+        private void Start()
+        {
+            GameManager.Instance.ShowEndcard();
         }
     }
 }
