@@ -14,7 +14,7 @@ namespace DatdevUlts.AnimationUtils
         [SerializeField] private float _defaultMixDuration = 0.25f;
         [SerializeField] private bool _enableLog;
         [AnimName] [SerializeField] private string _animName;
-        private string m_animName = "";
+        private string m_animName;
         private Animator _animator;
         private AnimatorEvent _animatorEvent;
         private bool _pausingLoop;
@@ -218,6 +218,20 @@ namespace DatdevUlts.AnimationUtils
             Action onStart = null, Action onEnd = null, int layer = 0, bool quiet = true, bool protectEnd = true,
             bool forceCrossFade = true, bool forceReplay = false)
         {
+            var has = Animator.HasState(layer, Animator.StringToHash(animationName));
+            if (!has)
+            {
+                if (!quiet)
+                {
+                    if (_enableLog)
+                    {
+                        Debug.LogError($"State {animationName} of layer {layer} is NULL");
+                    }
+
+                    return;
+                }
+            }
+
             if (mixDuration <= -0.5f)
             {
                 mixDuration = _defaultMixDuration;
@@ -260,7 +274,22 @@ namespace DatdevUlts.AnimationUtils
 
             if (forceReplay || animNameBefore != m_animName)
             {
-                Animator.Play(animationName, layer);
+                if (!forceCrossFade && mixDuration <= OffsetEnd || mixDuration <= OffsetEnd)
+                {
+                    Animator.Play(animationName, layer, 0);
+                }
+                else
+                {
+                    Animator.CrossFadeInFixedTime(animationName, mixDuration, layer, 0);
+
+                    if (Awaked)
+                    {
+                        if (!Pause)
+                        {
+                            Animator.Update(0);
+                        }
+                    }
+                }
             }
             
 

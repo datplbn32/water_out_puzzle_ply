@@ -29,7 +29,7 @@ namespace DatdevUlts
 
         protected void OnDisable()
         {
-            gameObject.SetActive(false);
+            // gameObject.SetActive(false);
         }
     }
 }

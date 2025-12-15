@@ -1,0 +1,15 @@
+booster_magicstar.png
+size:804,436
+filter:Linear,Linear
+pma:true
+Body
+bounds:725,12,77,127
+offsets:6,55,89,182
+Star
+bounds:444,141,308,291
+offsets:4,7,315,303
+Star_Glow
+bounds:2,2,440,430
+offsets:11,14,465,459
+wing
+bounds:444,18,279,121
